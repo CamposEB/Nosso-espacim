@@ -1,0 +1,24 @@
+/* Melhorias — carregar depois de style.css */
+/* Corrige a logo esticada (img-missing herdava min-height:220px) */
+.brand img{height:44px;min-height:0;object-fit:cover}
+/* Hero com mídia à direita */
+.hero-in{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
+.hero-media{margin:0}
+.hero-media img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r);transform:rotate(2deg);box-shadow:-12px 12px 0 var(--olive)}
+.hero-media figcaption{color:#fff;opacity:.75;text-align:right;margin-top:1.2rem}
+@media(max-width:900px){.hero-in{grid-template-columns:1fr}.hero-media{display:none}}
+/* Vídeos */
+.vids{background:var(--sage)}
+.reels{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem;margin-top:2.5rem}
+.reel{position:relative;aspect-ratio:9/16;border-radius:var(--r);overflow:hidden;background:var(--forest)}
+.reel video{width:100%;height:100%;object-fit:cover;display:block}
+.reel button{position:absolute;right:.7rem;bottom:.7rem;width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:1.2rem;cursor:pointer}
+.reel span{position:absolute;left:0;right:0;bottom:0;padding:2rem 4.2rem 1rem 1rem;background:linear-gradient(transparent,rgba(0,0,0,.7));color:#fff;font-weight:500;font-size:.95rem;pointer-events:none}
+.vids .cta-row{margin-top:2rem}
+body.lock{overflow:hidden}
+/* Rodapé: direitos + marca do desenvolvedor */
+.rodape__base{margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.1);font-size:.85rem;gap:.5rem 1.5rem}
+.rodape__base p{margin:0;opacity:.75}
+.marca-dev a{color:var(--lime);font-weight:700;text-decoration:none}
+.marca-dev a:hover{text-decoration:underline}
+@media(max-width:600px){.rodape__base{justify-content:center;text-align:center}}
